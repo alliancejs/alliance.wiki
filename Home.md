@@ -1,38 +1,34 @@
-# Alliance Framework
+Welcome to the Alliance wiki! (Still under construction)
 
-Alliance — is a scalable TypeScript framework with an environment which make it possible to create shells, run the server with live-reload, etc.
+### Tutorials
 
-## Installation
-
-Install environment with the following command:
-```bash
-$ npm install alliance -g
-```
-
-## Create new project
-
-Create an application with the following commands:
-```bash
-$ cd /var/www/myapp
-$ alliance init
-```
-
-Then, we can fire up the server with our application:
-
-```bash
-$ alliance run --build
-```
-
-Server options:
-
-* `--path` — application path. can be useful if application running not from the project working directory.
-* `--port` — server port
-* `--build` — build project before running
-* `--debug` — run server with live-reload and debug output
-* `--config` — path to custom configuration file
-
-Example:
-
-```bash
-$ alliance run --port 9000 --path /var/www/myapp
-```
+1. [Gettings Started](/gettings)
+   * [Installation](/gettings)
+   * [Creating application](/gettings)
+   * [Adding controllers](/gettings)
+   * [Adding shells](/gettings)
+   * [Adding models](/gettings)
+   * [Migrations](/gettings)
+2. [Docs](/gettings)
+   * [Server](/gettings)
+   * [Controllers](/gettings)
+   * [Models](/gettings)
+   * [Shells](/gettings)
+   * [Views](/gettings)
+   * [Migrations](/gettings)
+3. [Sources](/gettings)
+   1. [Server/bin](/gettings)
+      * [alliance (core bin)](/gettings)
+      * [build](/gettings)
+      * [create](/gettings)
+      * [init](/gettings)
+      * [migrations](/gettings)
+      * [run](/gettings)
+      * [server](/gettings)
+      * [shell](/gettings)
+   2. [Framework](/gettings)
+      * [core](/gettings)
+      * [core/application](/gettings)
+      * [core/abstract_controller](/gettings)
+      * [core/controller](/gettings)
+      * [core/action](/gettings)
